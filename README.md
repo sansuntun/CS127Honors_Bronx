@@ -38,6 +38,17 @@ We created a custom Python dictionary that maps our dataset’s tract IDs to six
 
 ![Mobility Outcomes Plot](Moboutcomes-Bronx.png)
 
+We created a box plot that summarizes the distribution of kfr mobility outcomes in the bronx, showing a median around 0.398 inside a small interquartile box, with a lower whisker extending down to about 0.299 for the lowest opportunity tracts and an upper whisker reaching above 0.50 alongside outliers above 0.62. These outlier tracts reveal that economic mobility for a child is very much dependent on where they grow up, raising the question of how individual neighborhoods within the Bronx stack up against these overall borough trends?  
+
+![Neighborhoods Boxplot](Neighborhood-Bronx.png)
+
+
+![Mobility Outcomes by Neighborhoods](MO-Neighborhood.png)
+
+
+![Neighborhood Stats](Scores.png)
+
+![Economic Mobility Across Bronx Census Tracts](heatmap.png)
 
 
 ## Neighborhood Links
