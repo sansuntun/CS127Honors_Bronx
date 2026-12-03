@@ -1,6 +1,8 @@
 # CS127Honors_Bronx
 
-## kfr_pooled_pooled_p25- Bronx:
+Have you ever wondered if the neighborhood where you grew up will shape where you end up in life? Well, there is a way to answer that through the Opportunity Atlas which measures how the neighborhood where a child grows up affects their opportunities and, essentially, their outcomes as they become adults.  It is a free interactive mapping tool that looks at outcomes such as income, employment, and incarceration rates based on the neighborhoods where children grew up. The whole purpose of the Opportunity Atlas is to provide information about what influences upward mobility by deeply comparing areas that may seem similar but produce different outcomes for children that may not be visible to the naked eye.
+
+## kfr_pooled_pooled_p25-Bronx:
 
 Summary Statistics for kfr_pooled_pooled_p25- Bronx:
 
@@ -27,5 +29,3 @@ Summary Statistics for kfr_pooled_pooled_p25- Bronx:
 * Pairs with gap >= 0.20: 2
 * Pairs with gap >= 0.30: 0
 * Top pair distance:  0.9997996408421445 km
-
-Have you ever wondered if the neighborhood where you grew up will shape where you end up in life? Well, there is a way to answer that through the Opportunity Atlas which measures how the neighborhood where a child grows up affects their opportunities and, essentially, their outcomes as they become adults.  It is a free interactive mapping tool that looks at outcomes such as income, employment, and incarceration rates based on the neighborhoods where children grew up. The whole purpose of the Opportunity Atlas is to provide information about what influences upward mobility by deeply comparing areas that may seem similar but produce different outcomes for children that may not be visible to the naked eye.
