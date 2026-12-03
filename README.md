@@ -18,6 +18,11 @@ Summary Statistics for kfr_pooled_pooled_p25- Bronx:
 
 ## Map of Mobility Outcomes in the Bronx
 
+<dl>
+<iframe src="Bronx_Map.html" width="600" height="400" frameborder="0"
+  marginwidth="0" marginheight="0" allowfullscreen></iframe>
+</dl>
+  
 ![Bronx Map](Bronx_Map.svg)
 
 ## Tract Pair with the Largest Income Gap 
