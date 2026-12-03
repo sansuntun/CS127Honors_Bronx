@@ -20,7 +20,7 @@ Summary Statistics for kfr_pooled_pooled_p25- Bronx:
 
 ![Bronx Map](Bronx_Map.svg)
 
-## Block Pair with the Largest Income Gap 
+## Tract Pair with the Largest Income Gap 
 
 * Largest-gap pair: Tract 35600 (kfr = 0.39485767 ) and tract 31400 (kfr = 0.60382378 )
 * Tracts analyzed:  328
