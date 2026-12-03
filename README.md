@@ -42,6 +42,8 @@ We created a box plot that summarizes the distribution of kfr mobility outcomes 
 
 ![Neighborhoods Boxplot](Neighborhood-Bronx.png)
 
+We created another box plot that represents extreme levels of stratification and geographic disparity within the Bronx, where our focus neighborhoods of Pelham Gardens (median 0.48) and Pelham Pkwy (median 0.45) perform quite well alongside Riverdale (median above 0.50) while neighborhoods like Longwood and Belmont have severely subdued medians below 0.38. Longwood has an extremely narrow box plot that indicates consistent opportunity throughout all its tracts, whereas Pelham Gardens displays a wider spread that reveals that even with a higher-performing neighborhood, individual tracts experience more varied socioeconomic outcomes. 
+
 
 ![Mobility Outcomes by Neighborhoods](MO-Neighborhood.png)
 
