@@ -1,6 +1,6 @@
 # CS127Honors_Bronx
 
-Have you ever wondered if the neighborhood where you grew up will shape where you end up in life? Well, there is a way to answer that through the Opportunity Atlas which measures how the neighborhood where a child grows up affects their opportunities and, essentially, their outcomes as they become adults.  It is a free interactive mapping tool that looks at outcomes such as income, employment, and incarceration rates based on the neighborhoods where children grew up. The whole purpose of the Opportunity Atlas is to provide information about what influences upward mobility by deeply comparing areas that may seem similar but produce different outcomes for children that may not be visible to the naked eye.
+Have you ever wondered if the neighborhood where you grew up will shape your outcomes in life? We can begin to answer this through the Opportunity Atlas, a free and interactive database that tabulates the economic outcomes of children whose parents' income was at the 25th percentile. It looks at outcomes such as income, employment, and incarceration rates based on the neighborhoods where children grew up. The purpose of the Opportunity Atlas is to provide information about what influences upward mobility by comparing areas that are geographically in proximity to each other, but produce different outcomes for children. 
 
 ## kfr_pooled_pooled_p25-Bronx:
 
