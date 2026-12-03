@@ -30,6 +30,15 @@ Summary Statistics for kfr_pooled_pooled_p25- Bronx:
 * Pairs with gap >= 0.30: 0
 * Top pair distance:  0.9997996408421445 km
 
+## Borough Data Analysis
+
+![Bronx Distribution Plot](Bronx-Distribution.png)
+
+We created a custom Python dictionary that maps our dataset’s tract IDs to six Bronx neighborhoods like Pelham Garden and Pelham Pkwy, giving us a new neighborhood variable for borough-wide summary statistics and subgroup comparisons. Through the variable kfr_pooled_pooled_p25, we found that children from poor households across 328 Census tracts, reach around the 39th to 40th percentile by age 35 (mean 0.4040, median 0.3900), with a wide range from 0.2893 to 0.6208 showing significant differences between those doing poorly and those doing well.
+
+![Mobility Outcomes Plot](Moboutcomes-Bronx.png)
+
+
 
 ## Neighborhood Links
 
