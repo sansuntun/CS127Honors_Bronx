@@ -47,8 +47,13 @@ We created another box plot that represents extreme levels of stratification and
 
 ![Mobility Outcomes by Neighborhoods](MO-Neighborhood.png)
 
+We created a histogram overlaying mobility outcomes by neighborhood, showing Riverdale on the right (tracts fall between 0.45 to 0.60) and Pelham Gardens and Pelham Pkwy in the upper-middle range (0.40 to 0.55), while Longwood and Belmont are squeezed on the left below the 0.40 mark. This clear separation proves that neighborhood boundaries serve as powerful spatial dividers, determining whether a community’s traits mirror city-wide opportunity trends or fall well below them. 
+
 
 ![Neighborhood Stats](Scores.png)
+
+
+
 
 ![Economic Mobility Across Bronx Census Tracts](heatmap.png)
 
