@@ -33,4 +33,5 @@ Summary Statistics for kfr_pooled_pooled_p25- Bronx:
 
 ## Neighborhood Links
 
-[Visit Github](https://ayeshas2026.github.io/csci127Honors_PelhamGardens.github.io/)
+[Ayesha](https://ayeshas2026.github.io/csci127Honors_PelhamGardens.github.io/)
+[Sansu](https://sansuntun.github.io/CS127Honors-PelhamParkway/)
