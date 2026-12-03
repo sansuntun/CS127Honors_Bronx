@@ -57,6 +57,7 @@ We created side-by-side bar graphs comparing average adult income ranks and inte
 
 ![Economic Mobility Across Bronx Census Tracts](heatmap.png)
 
+We created a geographic color-coded scatter map plotting Bronx Census tracts by latitude and longitude on a red-to-green income rank scale (kfr_pooled_pooled_p25), revealing high mobility green clusters (above 0.45 and 0.50) in the northern and northeastern parts like Pelham Gardens, Pelham pkwy, and Riverdale, while shifting to darker red low-opportunity tracts (under 0.37) in Longwood and the South Bronx. This clear spatial divide proves that economic opportunity strictly follows geographical lines rather than occurring randomly, where a child raised in Pelham Gardens (Tract 31000) reaches an income rank near 0.48 compared to 0.34 in Longwood (Tract 11900), showing that the neighborhood in which you are raised heavily influences your future outcome. 
 
 
 ## Neighborhood Links
