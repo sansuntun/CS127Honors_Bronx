@@ -52,10 +52,11 @@ We created a histogram overlaying mobility outcomes by neighborhood, showing Riv
 
 ![Neighborhood Stats](Scores.png)
 
-
+We created side-by-side bar graphs comparing average adult income ranks and internal standard deviations across neighborhoods, showing Riverdale (0.5072), Pelham Gardens (0.4763), and Pelham Pkwy (0.4463) far above the 0.405 borough mean, while Belmont (0.3787) and Longwood (0.3480) fall behind. Meanwhile, Pelham Gardens shows the highest interval variation (0.0751 std) from varied housing and economic status, contrasting with neighborhoods facing systematic economic stagnation caused by disinvestment, redlining, and mid-century urban planning. 
 
 
 ![Economic Mobility Across Bronx Census Tracts](heatmap.png)
+
 
 
 ## Neighborhood Links
