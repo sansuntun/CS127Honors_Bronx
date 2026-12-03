@@ -14,6 +14,13 @@ Summary Statistics for kfr_pooled_pooled_p25- Bronx:
 | 75%   |  0.4302  |
 | max   |  0.6208  |
 
+## Map of Mobility Outcomes in the Bronx
+
+<dl>
+<iframe src="Bronx_Map.html" width="600" height="400" frameborder="0"
+  marginwidth="0" marginheight="0" allowfullscreen></iframe>
+</dl>
+
 ## Block Pair with the Largest Income Gap 
 
 * Largest-gap pair: Tract 35600 (kfr = 0.39485767 ) and tract 31400 (kfr = 0.60382378 )
