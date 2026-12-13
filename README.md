@@ -67,6 +67,6 @@ We created a geographic color-coded scatter map plotting Bronx Census tracts by 
 
 ## Neighborhood Links
 
-[Ayesha](https://ayeshas2026.github.io/csci127Honors_PelhamGardens.github.io/)
+[Ayesha](https://ayeshashahiddd.github.io/csci127Honors_PelhamGardens.github.io/)
 <br>
 [Sansu](https://sansuntun.github.io/CS127Honors-PelhamParkway/)
